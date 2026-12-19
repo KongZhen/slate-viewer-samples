@@ -5,18 +5,25 @@ set -euo pipefail
 target="${1:-.}"
 
 if [[ -f "$target" ]]; then
-  open -a "Slate" "$target"
+  open -a "Slate" -- "$target"
   exit 0
 fi
 
 if [[ -d "$target" ]]; then
-  latest="$(find "$target" -maxdepth 2 -type f \( -name '*.md' -o -name '*.jsonl' -o -name '*.ndjson' -o -name '*.json' -o -name '*.csv' -o -name '*.tsv' -o -name '*.yaml' -o -name '*.yml' -o -name '*.log' -o -name '*.txt' \) -print0 | xargs -0 ls -t 2>/dev/null | head -n 1)"
-  if [[ -z "${latest:-}" ]]; then
+  setopt local_options null_glob extended_glob
+  matches=(
+    "$target"/*.{md,markdown,jsonl,ndjson,json,csv,tsv,yaml,yml,log,txt,text}(N.om)
+    "$target"/*/*.{md,markdown,jsonl,ndjson,json,csv,tsv,yaml,yml,log,txt,text}(N.om)
+  )
+  if (( ${#matches[@]} == 0 )); then
     echo "No supported text/data files found in: $target" >&2
     exit 1
   fi
+  latest="$(print -r -l -- "${matches[@]}" | while IFS= read -r f; do
+    printf '%s\t%s\n' "$(stat -f '%m' -- "$f")" "$f"
+  done | sort -rn | head -n 1 | cut -f2-)"
   echo "Opening latest file in Slate: $latest"
-  open -a "Slate" "$latest"
+  open -a "Slate" -- "$latest"
   exit 0
 fi
 

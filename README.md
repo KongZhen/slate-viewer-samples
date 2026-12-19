@@ -2,7 +2,7 @@
 
 Sample local files and lightweight macOS helpers (Terminal, Raycast, Alfred) for testing and using **[Slate Viewer for Mac](https://slateviewer.com)** — a native macOS (26.0+) local viewer for AI-generated Markdown, JSONL/NDJSON, JSON, CSV/TSV, YAML, and TXT/LOG files.
 
-> **Local-first by design:** All files in this repository are synthetic, desensitized examples meant to benchmark and test local reading workflows without launching an IDE or uploading sensitive logs to web tools.
+> **Local-first by design:** All files in this repository are synthetic, desensitized examples meant to benchmark and test local reading workflows without launching an IDE or uploading sensitive logs to remote web tools.
 
 ## What's Inside
 
@@ -45,7 +45,7 @@ Slate Viewer includes a native **Finder Quick Look extension for Markdown** (`.m
 
 ## About Slate Viewer
 - **Official Website & Live Interactive Preview:** https://slateviewer.com
-- **Mac App Store:** https://apps.apple.com/app/id6789441727
+- **Mac App Store:** https://apps.apple.com/app/apple-store/id6789441727?pt=129029742&ct=github_samples&mt=8
 - **Platform:** Native macOS 26.0+ (Apple Silicon)
 - **Scope:** Local file reading & inspection for AI and developer outputs — intentionally not an IDE, not a knowledge-base vault, and not a cloud account hub.
 
