@@ -1,0 +1,7 @@
+case_id,category,input_format,file_size_kb,parse_ms,valid_schema,reviewer_note
+eval-001,agent_trace,jsonl,1240,18.4,true,"Clean nested tool payloads"
+eval-002,spec_doc,markdown,86,6.1,true,"Includes Mermaid flowchart and wide table"
+eval-003,dataset_export,csv,4820,41.7,true,"Quoted commas and multi-line cells"
+eval-004,api_payload,json,312,4.9,true,"Deeply nested response object"
+eval-005,pipeline_config,yaml,24,2.2,true,"Multi-document deployment manifest"
+eval-006,server_output,log,980,14.3,true,"ISO timestamps with structured tags"

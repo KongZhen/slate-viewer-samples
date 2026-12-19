@@ -1,0 +1,8 @@
+{"ts":"2026-12-18T09:00:01Z","session":"sess_demo_01","type":"system","cwd":"/Users/demo/project","model":"coding-agent-v1","note":"Synthetic sample trace"}
+{"ts":"2026-12-18T09:00:04Z","session":"sess_demo_01","type":"user","content":"Audit the CSV parser for UTF-8 BOM handling and write a short report."}
+{"ts":"2026-12-18T09:00:09Z","session":"sess_demo_01","type":"tool_call","tool":"read_file","args":{"path":"src/parser/csv.swift","lines":"1-120"}}
+{"ts":"2026-12-18T09:00:11Z","session":"sess_demo_01","type":"tool_result","tool":"read_file","status":"ok","bytes":4120,"findings":["BOM stripped only on first chunk","RFC 4180 quotes handled"]}
+{"ts":"2026-12-18T09:00:16Z","session":"sess_demo_01","type":"assistant","content":"Found one edge case: streaming reads only strip UTF-8 BOM when buffer size >= 3 bytes.","tokens":{"input":1840,"output":212}}
+{"ts":"2026-12-18T09:00:22Z","session":"sess_demo_01","type":"tool_call","tool":"run_tests","args":{"suite":"CSVParserTests"}}
+{"ts":"2026-12-18T09:00:25Z","session":"sess_demo_01","type":"tool_result","tool":"run_tests","status":"passed","passed":24,"failed":0,"duration_ms":642}
+{"ts":"2026-12-18T09:00:28Z","session":"sess_demo_01","type":"summary","result":"completed","artifacts":["samples/ai-architecture-report.md","samples/api-evaluation-metrics.csv"]}

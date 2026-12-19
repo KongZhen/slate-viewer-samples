@@ -1,0 +1,21 @@
+version: 1
+name: local-ai-artifact-review
+runtime:
+  platform: macos
+  min_os: "26.0"
+  network: disabled
+outputs:
+  - path: reports/architecture.md
+    format: markdown
+    features:
+      - tables
+      - mermaid
+  - path: traces/session.jsonl
+    format: jsonl
+    retention_days: 30
+  - path: metrics/eval.csv
+    format: csv
+    delimiter: ","
+viewer:
+  app: Slate Viewer
+  command: 'open -a "Slate"'

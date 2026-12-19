@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "1.0",
+  "generatedAt": "2026-12-18T09:15:00Z",
+  "task": "structured_eval_summary",
+  "environment": {
+    "os": "macOS 26.0",
+    "arch": "arm64",
+    "offlineMode": true
+  },
+  "checks": [
+    {
+      "id": "markdown-mermaid",
+      "passed": true,
+      "metrics": {
+        "renderMs": 28,
+        "tables": 1,
+        "diagrams": 1
+      }
+    },
+    {
+      "id": "jsonl-streaming",
+      "passed": true,
+      "metrics": {
+        "linesParsed": 12500,
+        "invalidLines": 0,
+        "peakMemoryMb": 42.6
+      }
+    }
+  ],
+  "warnings": []
+}
