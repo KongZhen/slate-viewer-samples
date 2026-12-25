@@ -8,14 +8,14 @@ Sample local files and lightweight macOS helpers (Terminal, Raycast, Alfred) for
 
 | File | Format | Typical AI / Dev Workflow | Related Guide |
 | --- | --- | --- | --- |
-| [`samples/ai-architecture-report.md`](./samples/ai-architecture-report.md) | Markdown + Mermaid + GFM Table | Claude / ChatGPT / Codex architecture specs & design reviews | [Native Mac Markdown Reader](https://slateviewer.com/formats/markdown-reader-mac/) |
-| [`samples/claude-code-session.jsonl`](./samples/claude-code-session.jsonl) | JSONL / NDJSON | Local coding-agent session logs & evaluation traces | [Native macOS JSONL & NDJSON Viewer](https://slateviewer.com/formats/jsonl-ndjson-viewer-mac/) |
-| [`samples/structured-response.json`](./samples/structured-response.json) | Nested JSON | Tool-call payloads, schema outputs, API responses | [Local JSON Viewer for Mac](https://slateviewer.com/formats/json-viewer-mac/) |
-| [`samples/api-evaluation-metrics.csv`](./samples/api-evaluation-metrics.csv) | Wide CSV | Benchmark matrices, prompt evaluation exports | [Lightweight CSV & TSV Viewer for Mac](https://slateviewer.com/formats/csv-tsv-viewer-mac/) |
-| [`samples/agent-workflow.yaml`](./samples/agent-workflow.yaml) | YAML | CI pipelines, Docker/Kubernetes & agent config manifests | [Local YAML Viewer for Mac](https://slateviewer.com/formats/yaml-viewer-mac/) |
+| [`samples/ai-architecture-report.md`](./samples/ai-architecture-report.md) | Markdown + Mermaid + GFM Table | Claude / ChatGPT / Codex architecture specs & design reviews | [Markdown Viewer for Mac](https://slateviewer.com/formats/markdown-reader-mac/) |
+| [`samples/claude-code-session.jsonl`](./samples/claude-code-session.jsonl) | JSONL / NDJSON | Local coding-agent session logs & evaluation traces | [JSONL & NDJSON Viewer for Mac](https://slateviewer.com/formats/jsonl-ndjson-viewer-mac/) |
+| [`samples/structured-response.json`](./samples/structured-response.json) | Nested JSON | Tool-call payloads, schema outputs, API responses | [JSON Viewer for Mac](https://slateviewer.com/formats/json-viewer-mac/) |
+| [`samples/api-evaluation-metrics.csv`](./samples/api-evaluation-metrics.csv) | Wide CSV | Benchmark matrices, prompt evaluation exports | [CSV & TSV Viewer for Mac](https://slateviewer.com/formats/csv-tsv-viewer-mac/) |
+| [`samples/agent-workflow.yaml`](./samples/agent-workflow.yaml) | YAML | CI pipelines, Docker/Kubernetes & agent config manifests | [YAML Viewer for Mac](https://slateviewer.com/formats/yaml-viewer-mac/) |
 | [`scripts/open-in-slate.sh`](./scripts/open-in-slate.sh) | Shell / CLI Helper | Open local files or latest AI artifacts straight from Terminal | [How to Read Claude Code JSONL Transcripts on Mac](https://slateviewer.com/guides/claude-code-jsonl-transcript-viewer-mac/) |
 
-Need a quick zero-upload browser check before installing on Mac? Try the **[100% Client-Side Local JSONL & NDJSON Viewer](https://slateviewer.com/tools/jsonl-viewer/)** (parses strictly in browser memory — 0 file bytes uploaded), or browse [LOG & TXT Viewer for Mac](https://slateviewer.com/formats/log-txt-viewer-mac/) and [all Slate Viewer guides](https://slateviewer.com/guides/).
+Need a quick zero-upload browser check before installing on Mac? Try the **[100% Client-Side Local JSONL & NDJSON Viewer](https://slateviewer.com/tools/jsonl-viewer/)** (parses strictly in browser memory — 0 file bytes uploaded), or browse [LOG & TXT Viewer for Mac](https://slateviewer.com/formats/log-txt-viewer-mac/) and [all Slate Viewer guides](https://slateviewer.com/guides/). Localized format guides are also available in [日本語](https://slateviewer.com/ja/formats/jsonl-ndjson-viewer-mac/) and [简体中文](https://slateviewer.com/zh/formats/jsonl-ndjson-viewer-mac/).
 
 ## Quick Terminal & macOS Workflow Helpers
 
